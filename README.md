@@ -25,9 +25,13 @@
 
 ## 3. Danh sách câu hỏi nghiên cứu (Research Questions)
 
+1. Mối liên hệ giữa độ phức tạp và điểm đánh giá của board game khác nhau đến mức nào giữa ba thập niên phát hành từ 1990 đến 2019? [Phân tích câu 1](notebooks/02_question_1.ipynb)
+
 ---
 
 ## 4. Các phát hiện chính (Key Findings)
+
+- **Câu 1.** Trong 16.440 game có đủ hai điểm, hệ số Spearman giữa độ phức tạp và điểm đánh giá lần lượt là 0,557, 0,589 và 0,557 ở ba thập niên. Khi chỉ xét game có ít nhất 500 lượt chấm, cả ba hệ số vẫn dương và nhóm 1990 đứng đầu (0,622). [Kết quả và kiểm tra theo lượt đánh giá](notebooks/02_question_1.ipynb)
 
 ---
 
